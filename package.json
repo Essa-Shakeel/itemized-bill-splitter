@@ -1,0 +1,14 @@
+{
+  "name": "itemized-bill-splitter",
+  "version": "1.0.0",
+  "description": "Split a restaurant bill by what each person ordered, with tax and tip shared fairly.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/itemized-bill-splitter/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

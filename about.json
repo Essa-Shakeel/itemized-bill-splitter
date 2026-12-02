@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Assigns each menu item to the people who had it, with shared items split evenly",
+    "Discount off the food, then tax and tip in percent",
+    "Tip on food before or after tax",
+    "Shares add up to the bill to the cent, with fair rounding",
+    "Per-person breakdown and a summary you can copy"
+  ],
+  "how": "Each item is divided among the people ticked for it, then the discount is spread by each person's food. Tax is `(food - discount) x tax %`, and tip is `tip % x base`. Tax and tip are shared in proportion to each person's food, using largest-remainder cents.",
+  "topics": ["bill-splitting", "restaurant", "personal-finance"]
+}
